@@ -111,12 +111,11 @@ namespace HeadOffsetFixer
         public override void OnInitializeMelon()
         {
             RenderPipelineManager.beginCameraRendering +=
-                Il2CppSystem.Action<ScriptableRenderContext, Camera>.op_Implicit(
-                    (Action<ScriptableRenderContext, Camera>)OnBeginCameraRendering);
+                (Action<ScriptableRenderContext, Camera>)OnBeginCameraRendering;
 
             Page page = Page.Root.CreatePage("HeadOffsetFixer", Color.green, 0, true);
             page.CreateBool("Ignore Spectator Camera", Color.yellow, ignoreSpectator,
-                Il2CppSystem.Action<bool>.op_Implicit((Action<bool>)(value => ignoreSpectator = value)));
+                value => ignoreSpectator = value);
 
             LoggerInstance.Msg("HeadOffsetFixer 1.3.1 initialized (path-based rig pairing).");
             MelonCoroutines.Start(InitialAvatarBuild());
