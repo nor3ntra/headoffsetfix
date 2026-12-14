@@ -7,6 +7,7 @@ using HarmonyLib;
 using Il2CppInterop.Runtime.InteropTypes;
 using Il2CppSLZ.Marrow;
 using Il2CppSLZ.VRMK;
+using Avatar = Il2CppSLZ.VRMK.Avatar;
 using MelonLoader;
 using UnityEngine;
 using UnityEngine.Rendering;
